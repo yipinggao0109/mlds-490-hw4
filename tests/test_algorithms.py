@@ -26,6 +26,12 @@ def test_roulette_rejects_negative_fitness():
         roulette_probabilities(np.array([0.5, -0.1]))
 
 
+def test_roulette_rejects_nonfinite_fitness():
+    for invalid_value in (np.nan, np.inf):
+        with pytest.raises(ValueError):
+            roulette_probabilities(np.array([0.5, invalid_value]))
+
+
 def test_one_point_crossover_respects_search_space():
     ga = GeneticAlgorithm(lambda batch, activation: 0.0, seed=1)
     first = Individual(16, "relu", identifier=1)

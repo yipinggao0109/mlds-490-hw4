@@ -163,8 +163,9 @@ def train_full_and_test(
     optimizer = torch.optim.SGD(
         model.parameters(), lr=learning_rate, momentum=0.9, weight_decay=1e-4
     )
-    milestones = sorted({max(1, int(epochs * fraction)) for fraction in (0.50, 0.75, 0.90)})
-    scheduler = torch.optim.lr_scheduler.MultiStepLR(optimizer, milestones=milestones, gamma=0.2)
+    scheduler = torch.optim.lr_scheduler.MultiStepLR(
+        optimizer, milestones=[80, 120, 145], gamma=0.2
+    )
     criterion = nn.CrossEntropyLoss()
     history: list[dict[str, float]] = []
 

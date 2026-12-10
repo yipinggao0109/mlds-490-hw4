@@ -21,10 +21,12 @@ class Individual:
 
 def roulette_probabilities(fitness: np.ndarray) -> np.ndarray:
     values = np.asarray(fitness, dtype=float)
+    if np.any(~np.isfinite(values)):
+        raise ValueError("Roulette fitness values must be finite")
     if np.any(values < 0):
         raise ValueError("Roulette fitness values must be nonnegative")
     total = values.sum()
-    if not np.isfinite(total) or total <= 0:
+    if total <= 0:
         return np.full(len(values), 1.0 / len(values))
     return values / total
 

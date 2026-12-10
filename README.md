@@ -10,7 +10,6 @@ This repository contains the code and experiment outputs for Assignment 4. It tu
 - `tests/`: focused tests for roulette selection, crossover bounds, activation handling, and categorical parameter decoding
 - `results/figures/`: all figures used in the report
 - `results/tables/`: complete search logs and validation results
-- `mlds_assignment4.pdf`: assignment instructions
 
 The dataset and trained checkpoints are intentionally excluded from Git because they are not needed to review the implementation.
 
@@ -55,7 +54,7 @@ python scripts/run_validation.py \
 Run the focused tests and style check with:
 
 ```bash
-pytest
+python -m pytest
 ruff check src scripts tests
 ```
 
@@ -63,4 +62,4 @@ The experiment script automatically uses Apple MPS when PyTorch reports it as av
 
 ## Main result
 
-With the fixed split and seed used in the report, the genetic algorithm selected batch size 75 with ReLU, while Bayesian optimization selected batch size 16 with sigmoid. After retraining on the combined training and validation data, their held-out test macro-F1 scores were 0.9212 and 0.9596, respectively. Complete per-generation and per-evaluation records are available in `results/tables/ga_progress.csv` and `results/tables/bo_progress.csv`.
+With the fixed split and seed used in the report, the genetic algorithm selected batch size 75 with ReLU, while Bayesian optimization selected batch size 16 with sigmoid. After retraining on the combined training and validation data, their held-out test macro-F1 scores were 0.9137 and 0.9627, respectively. Complete per-generation and per-evaluation records are available in `results/tables/ga_progress.csv` and `results/tables/bo_progress.csv`.

@@ -1,0 +1,7 @@
+{
+  "batch_size": 16,
+  "activation": "sigmoid",
+  "validation_f1": 0.954214153312164,
+  "best_epoch": 83,
+  "final_training_epochs": 125
+}

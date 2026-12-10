@@ -1,0 +1,3 @@
+method,batch_size,activation,search_f1,extended_f1,absolute_difference,extended_best_epoch,extended_epochs_run
+GA,75,relu,0.9292465469171354,0.9292465469171354,0.0,117,147
+BO,16,sigmoid,0.954214153312164,0.9542141533121639,1.1102230246251565e-16,83,113

@@ -1,0 +1,8 @@
+{
+  "train_validation_overlap": 0,
+  "max_class_proportion_difference": 7.05561615659267e-05,
+  "all_classes_in_train": true,
+  "all_classes_in_validation": true,
+  "all_classes_in_test": true,
+  "test_samples_used_during_search": 0
+}

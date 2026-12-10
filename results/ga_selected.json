@@ -1,0 +1,7 @@
+{
+  "batch_size": 75,
+  "activation": "relu",
+  "validation_f1": 0.9292465469171354,
+  "best_epoch": 117,
+  "final_training_epochs": 53
+}

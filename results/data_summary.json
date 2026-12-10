@@ -1,0 +1,52 @@
+{
+  "split_seed": 490,
+  "original_train_clients": 100,
+  "original_test_clients": 1,
+  "digit_train_clients": 100,
+  "digit_test_clients": 1,
+  "pooled_digit_samples": 9517,
+  "train_samples": 7613,
+  "validation_samples": 1904,
+  "test_samples": 1049,
+  "train_class_counts": [
+    799,
+    875,
+    723,
+    812,
+    718,
+    655,
+    726,
+    797,
+    744,
+    764
+  ],
+  "validation_class_counts": [
+    200,
+    219,
+    181,
+    203,
+    179,
+    164,
+    181,
+    200,
+    186,
+    191
+  ],
+  "test_class_counts": [
+    103,
+    114,
+    118,
+    101,
+    100,
+    85,
+    105,
+    114,
+    115,
+    94
+  ],
+  "train_validation_overlap": 0,
+  "pixel_min": 0.0,
+  "pixel_max": 1.0,
+  "torch_version": "2.10.0",
+  "device": "cpu"
+}
